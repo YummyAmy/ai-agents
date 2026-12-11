@@ -1,0 +1,6 @@
+{
+  "name": "grant-finder",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01"
+  // Set the key as a secret, never here:  npx wrangler secret put GEMINI_KEY
+}
