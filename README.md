@@ -1,6 +1,6 @@
 # AI agents
 
-Small agents I build for real problems, with the checks that keep them honest. Each folder runs on its own and has its own tests.
+Small agents I build for business problems or operations, with all the checks. the folder runs on its own and has its own tests.
 
 | Folder | What it is | Stack |
 |---|---|---|
@@ -9,13 +9,13 @@ Small agents I build for real problems, with the checks that keep them honest. E
 
 ## How I build them
 
-- **A person approves before the agent acts.** The grant finder shows you its search phrases and waits.
-- **The model chooses, it doesn't invent.** Answers are checked against the source data, and anything the source didn't return is thrown out.
-- **When something breaks, you still get something useful.** If the model's answer is unusable, the plain search results come back instead of an error.
+- **A person approves before the agent acts** The grant finder shows you its search phrases and waits.
+- **The model chooses, it doesn't invent.** Answers are always checked against the source data, and anything the source didn't return is thrown out.
+- **When something breaks, you still get something useful.** if the model's answer is unusable, the plain search results come back instead of an error.
 - **Keys stay on the server.** Nothing secret goes in the page or the repo.
 - **Tests run without a key.** The agent tests replay scripted model turns, so anyone can run them.
 
-## Also
+## Also check out: 
 
 - [Warmline](https://github.com/YummyAmy/Warmline) writes cold-outreach openers with the Anthropic API, with server-side limits and a checker for AI-sounding phrases.
 - [Newsletter Signals](https://github.com/YummyAmy/newsletter-signals) analyzes newsletter exports entirely in the browser, so no subscriber data leaves your device.
